@@ -127,4 +127,4 @@ With the sniper rifle ZL opens and closes the scope, R and L zoom in and out. A 
 - The makers of the libraries in [`THIRD-PARTY-LICENSES.txt`](THIRD-PARTY-LICENSES.txt)
 
 ## Licence
-[MIT](LICENSE). The licences of the libraries are in [`THIRD-PARTY-LICENSES.txt`](THIRD-PARTY-LICENSES.txt). This repository holds the releases and their instructions.
+The port is under the [MIT licence](LICENSE). The original licence of Postal 2 Reimplemented 0.3.0, which it is based on, is in [`LICENSE-Postal-2-Reimplemented.txt`](LICENSE-Postal-2-Reimplemented.txt). The licences of the libraries are in [`THIRD-PARTY-LICENSES.txt`](THIRD-PARTY-LICENSES.txt). This repository holds the releases and their instructions.
