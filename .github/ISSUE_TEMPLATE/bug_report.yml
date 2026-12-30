@@ -1,0 +1,42 @@
+name: Report a problem
+description: A crash, a freeze, or something that looks or plays wrong
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: console
+    attributes:
+      label: Console
+      options:
+        - New 3DS
+        - New 3DS XL
+        - New 2DS XL
+    validations:
+      required: true
+  - type: dropdown
+    id: start
+    attributes:
+      label: How do you start the game?
+      options:
+        - CIA from the HOME menu
+        - Homebrew Launcher (3dsx)
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Day and place
+      placeholder: Tuesday, in front of the library
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do just before it, and does it happen every time? A photo of the screen helps.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Drag sdmc:/3ds/postal2/postal2-boot.log in here, copied before the next start of the game. If you have started it once more already, take postal2-boot-prev.log. Please do not attach the TexCache folder.
