@@ -1,12 +1,14 @@
 # POSTAL 2 for New Nintendo 3DS
 
-![The trailer, on a real New 3DS](images/trailer.png)
+![POSTAL 2 - New Nintendo 3DS](images/cover.jpg)
 
 **[Download the beta](https://github.com/Taifuoguru/Postal-2-New3DS/releases)** | [Installing](#installing) | [Settings](#settings) | [Buttons](#buttons) | [Questions](#questions) | [Report a problem](https://github.com/Taifuoguru/Postal-2-New3DS/issues/new/choose)
 
 An unofficial, free fan port of **POSTAL 2** for the **New 3DS, New 3DS XL and New 2DS XL**. It is not made or supported by Running With Scissors or Nintendo.
 
 > **You need your own copy of POSTAL 2** (for example from Steam) and a console with custom firmware. Apart from the picture and the short voice line of the HOME menu, no game files are included. It does not run on the old 3DS/2DS.
+
+![The trailer, on a real New 3DS](images/trailer.png)
 
 | ![Throwing a 3DS](images/throwable-3ds.png) | ![Inside a building](images/indoors.png) |
 |---|---|
