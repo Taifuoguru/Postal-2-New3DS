@@ -18,11 +18,10 @@ WHAT IS IN IT
 - Cheats with pages for days and places, and an FPS counter.
 
 ONLY IN THIS PORT
-- A 3DS to throw. You have it from the start, and it lies in three game shops and arcades.
-- The Slayer, a giant iron sword, hidden in a kitchen in the West mall. One stroke kills.
-- A bust of Atatürk in the entrance hall of the police station.
-  CAREFUL: the third hit on it, or urine that reaches it, sends the game back to the first day.
-  Save before you shoot around there.
+- A 3DS to throw. You carry it from the start, and more of them turn up in three places around town.
+- A secret second weapon, hidden somewhere on the map.
+- One more Easter egg waits in town. SAVE before you shoot around in the police station:
+  the game can send you back to the first day.
 
 INSTALLING
 1. Start PREPARE-SD.exe on your PC. It is a window with two folders:
@@ -77,6 +76,12 @@ postal2-boot.log          Look here when something goes wrong
 
 A save is written to the card while the game goes on (a few seconds). Do not switch the
 console off during that time; leaving the game normally completes the save.
+
+TIPS
+- Some loading screens take long. The game also saves during that time, so do not switch the
+  console off; just wait.
+- If the frame rate drops very low, pause the game with START and resume it. That often brings
+  it back up.
 
 KNOWN GAPS
 - The frame rate drops in crowded places; the first few seconds in a map are slow.
