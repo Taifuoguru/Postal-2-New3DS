@@ -38,7 +38,7 @@ An unofficial, free fan port of **POSTAL 2** for the **New 3DS, New 3DS XL and N
 ## Only in this port
 - **A 3DS you can throw.** You carry it from the start, and more of them turn up in three places around town.
 - **A secret second weapon**, hidden somewhere on the map. Finding it is up to you.
-- **One more Easter egg** waits in town. Save your game before you shoot around in the police station!
+- **There is an Easter egg, too.**
 
 ## Installing
 Download **`PREPARE-SD.exe`** and **`postal2.cia`** from the [Releases](https://github.com/Taifuoguru/Postal-2-New3DS/releases) page.

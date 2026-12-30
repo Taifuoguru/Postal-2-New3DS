@@ -20,8 +20,7 @@ WHAT IS IN IT
 ONLY IN THIS PORT
 - A 3DS to throw. You carry it from the start, and more of them turn up in three places around town.
 - A secret second weapon, hidden somewhere on the map.
-- One more Easter egg waits in town. SAVE before you shoot around in the police station:
-  the game can send you back to the first day.
+- There is an Easter egg, too.
 
 INSTALLING
 1. Start PREPARE-SD.exe on your PC. It is a window with two folders:
