@@ -57,8 +57,12 @@ Download **`PREPARE-SD.exe`** and **`postal2.cia`** from the [Releases](https://
 2. Press **Prepare the files** and wait for "Finished" (3-4 GB free space needed).
    ![The window of PREPARE-SD.exe](images/prepare-sd.png)
 3. If you chose a folder, send the `3ds` folder in it to the root of the SD card, by card reader or FTP.
-4. Install `postal2.cia` with FBI.
+4. Install `postal2.cia` with FBI, or let the console download it: in FBI choose **Remote Install > Scan QR Code** and scan the code below.
 5. No sound? Run the DSP1 application once.
+
+<img src="images/install-qr.png" width="260" alt="QR code of postal2.cia for FBI">
+
+The code installs the application only. The game files of step 1 to 3 are still needed.
 
 Windows may warn about the program because it is not signed: "More info", then "Run anyway".
 `postal2-New3DS-beta.zip` has everything together: both files, the Homebrew Launcher version, `README.txt` and the licences.
