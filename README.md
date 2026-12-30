@@ -2,6 +2,8 @@
 
 ![The trailer, on a real New 3DS](images/trailer.png)
 
+**[Download the beta](https://github.com/Taifuoguru/Postal-2-New3DS/releases)** | [Installing](#installing) | [Settings](#settings) | [Buttons](#buttons) | [Questions](#questions) | [Report a problem](https://github.com/Taifuoguru/Postal-2-New3DS/issues/new/choose)
+
 An unofficial, free fan port of **POSTAL 2** for the **New 3DS, New 3DS XL and New 2DS XL**. It is not made or supported by Running With Scissors or Nintendo.
 
 > **You need your own copy of POSTAL 2** (for example from Steam) and a console with custom firmware. Apart from the picture and the short voice line of the HOME menu, no game files are included. It does not run on the old 3DS/2DS.
@@ -39,6 +41,13 @@ An unofficial, free fan port of **POSTAL 2** for the **New 3DS, New 3DS XL and N
 - **A 3DS you can throw.** You carry it from the start, and more of them turn up in three places around town.
 - **A secret second weapon**, hidden somewhere on the map. Finding it is up to you.
 - **There is an Easter egg, too.**
+
+## What you need
+| Console | New 3DS, New 3DS XL or New 2DS XL with custom firmware and FBI |
+|---|---|
+| Game | Your own copy of POSTAL 2 for the PC (Steam or GOG) |
+| PC | Windows, to prepare the files once |
+| SD card | 3-4 GB of free space |
 
 ## Installing
 Download **`PREPARE-SD.exe`** and **`postal2.cia`** from the [Releases](https://github.com/Taifuoguru/Postal-2-New3DS/releases) page.
@@ -79,11 +88,26 @@ Pause > Options > Controls has a page made for the console:
 | D-Pad left, right | Choose item | D-Pad up | Kick |
 | D-Pad down | Crouch / stand | SELECT, START | Map, pause |
 
-More about them in [`README.txt`](README.txt).
+With the sniper rifle ZL opens and closes the scope, R and L zoom in and out. A small push of the Circle Pad walks slowly. R and L open the weapon list, and the fire button takes the chosen weapon.
 
 ## Tips
 - Some loading screens take long. The game also saves during that time, so do not switch the console off; just wait.
 - If the frame rate drops very low, pause the game with START and resume it. That often brings it back up.
+
+## Questions
+**Does it run on an old 3DS or 2DS?** No. It needs the memory and the extra cores of the New 3DS family.
+
+**Is the game included?** No. `PREPARE-SD.exe` makes the files from your own copy. It does not download anything and removes nothing.
+
+**Can I send the files without taking the SD card out?** Yes. Choose a folder on the PC as the destination, then send the `3ds` folder in it by FTP while the game is closed.
+
+**How do I update?** Install the new `postal2.cia` over the old one. The prepared files and your saves stay, unless the notes of a release say otherwise.
+
+**CIA or Homebrew Launcher?** The CIA. Started from the HOME menu it gets the most memory.
+
+**Where are my saves and settings?** In `sdmc:/3ds/postal2/Saves` and `sdmc:/3ds/postal2/System/3DS-Settings.ini`. Delete the second file to get the default settings back.
+
+**There is no music.** The game's `Music` folder (.ogg files) has to be on the card, in `3ds/postal2/Music`.
 
 ## Known gaps (this is a beta)
 - The frame rate drops in fights and crowded places, and more with 3D on
@@ -92,10 +116,13 @@ More about them in [`README.txt`](README.txt).
 - *Paradise Lost* is not supported
 
 ## Reporting a problem
-Say where it happened and attach `sdmc:/3ds/postal2/postal2-boot.log`. Please do not share the `TexCache` folder: it is made from the game's textures.
+[Open an issue](https://github.com/Taifuoguru/Postal-2-New3DS/issues/new/choose), say where it happened and attach `sdmc:/3ds/postal2/postal2-boot.log`. Please do not share the `TexCache` folder: it is made from the game's textures.
 
 ## Thanks
-p2HookedDev, whose open source work (MIT) this port is built on; Running With Scissors for POSTAL 2, all rights in the game stay with them; devkitPro, libctru and citro3d.
+- **p2HookedDev**, whose [Postal 2 Reimplemented](https://github.com/p2HookedDev/Postal-2-Reimplemented) this port is built on (version 0.3.0, commit [`252026d`](https://github.com/p2HookedDev/Postal-2-Reimplemented/tree/252026dca959ca51c03e83dbe121a98a80583745), under the MIT licence)
+- **Running With Scissors** for POSTAL 2. All rights in the game stay with them
+- **devkitPro**, libctru and citro3d
+- The makers of the libraries in [`THIRD-PARTY-LICENSES.txt`](THIRD-PARTY-LICENSES.txt)
 
 ## Licence
 [MIT](LICENSE). The licences of the libraries are in [`THIRD-PARTY-LICENSES.txt`](THIRD-PARTY-LICENSES.txt). This repository holds the releases and their instructions.
