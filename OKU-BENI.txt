@@ -1,0 +1,98 @@
+POSTAL 2 - NEW NINTENDO 3DS (beta, sürüm 35)
+Port: Taifuoguru
+
+Bir hayranın yaptığı, resmî olmayan ücretsiz bir porttur. Running With Scissors ya da Nintendo ile ilgisi yoktur.
+Yalnızca özel yazılımlı New 3DS, New 3DS XL ve New 2DS XL içindir. Eski 3DS/2DS'te çalışmaz.
+HOME menüsündeki resim ve kısa ses dışında bu pakette oyunun kendi dosyaları YOKTUR. PC'de kendi
+POSTAL 2 kopyanız (örneğin Steam'den) gerekir.
+
+NELER VAR
+- Pazartesiden cumaya bütün hafta ve Apocalypse Weekend (cumartesi, pazar).
+- İki ekran: harita, eşyalar, silah ve hileler altta; yürürken canlı harita.
+- Konsolun sürgüsüyle 3D. Her kare iki kez çizildiği için kare hızı düşer.
+- Fizik ve çizim ayrı çekirdeklerde, 178 MB'a kadar bellek (CIA olarak kurup ana menüden açınca).
+- Oyun, dosyalarınızın dilini tanır. Kendi çevirileriniz: System/3DS-Text-tr.txt dosyasına
+  "İngilizcesi=Çevirisi" yazın.
+- Dokunmatik ekrana göre yapılmış silah otomatları: listeyi parmakla kaydırın, dokunup seçin, çift
+  dokunup satın alın.
+- Gün ve yer seçilebilen hileler, FPS sayacı.
+
+YALNIZCA BU PORTTA
+- Fırlatılabilen 3DS. Baştan çantanızdadır, üç oyun salonu ve dükkânında da bulunur.
+- Slayer: West mall'da bir mutfakta saklı dev demir kılıç. Tek vuruşta öldürür.
+- Polis merkezinin giriş holünde Atatürk büstü.
+  DİKKAT: üçüncü isabet ya da ona ulaşan idrar oyunu ilk güne döndürür. Orada ateş etmeden önce kaydedin.
+
+KURULUM
+1. PC'de PREPARE-SD.exe'yi açın. Pencerede iki klasör vardır:
+   - POSTAL 2 klasörünüz. Steam ya da GOG'daki oyunu kendisi bulur; bulamazsa "Gözat..." ile seçin.
+   - Hazırlanan dosyaların konacağı yer: konsolun SD kartı ya da PC'de herhangi bir klasör.
+2. "Dosyaları hazırla"ya basın, "Bitti" yazana kadar bekleyin. Oyun dosyalarını kopyalar, dokuları
+   hazırlar. Yaklaşık 3-4 GB boş yer gerekir. Hiçbir şeyi silmez. Yarıda kalırsa yeniden açın, kaldığı
+   yerden devam eder.
+3. PC'de bir klasör seçtiyseniz içindeki "3ds" klasörünü kart okuyucuyla ya da FTP ile SD kartın köküne
+   atın. Oyun o sırada kapalı olsun. Kartta eski 3ds/postal2/TexCache varsa önce onu silin.
+4. postal2.cia dosyasını karta atıp FBI ile kurun. (PREPARE-SD.exe'nin yanında durursa program onu da
+   hazırlanan dosyaların yanına koyar.) Homebrew Launcher için postal2.3dsx vardır.
+5. Ses için konsolda DSP dosyası (sdmc:/3ds/dspfirm.cdc) olmalıdır. Yoksa "DSP1"
+   uygulamasını bir kez çalıştırın. Bu dosya olmadan oyun sessiz çalışır.
+
+Portun yeni sürümü çıkınca, notlarında başka bir şey yazmıyorsa yalnızca yeni postal2.cia yeterlidir.
+Windows, imzalı olmadığı için PREPARE-SD.exe'ye uyarı verebilir: "Ek bilgi", sonra "Yine de çalıştır".
+
+
+TUŞLAR
+Circle Pad  Yürü              C-Stick     Bak
+ZR          Ateş              ZL          İkinci ateş
+R           Sonraki silah     L           Önceki silah
+A           Zıpla             X           Eşyayı kullan
+B           Fermuar           Y           Eller / silah
+Yön sol-sağ Eşya seç          Yön yukarı  Tekme
+Yön aşağı   Eğil / kalk       SELECT      Harita
+START       Duraklat
+Haritayı, gazeteyi ve istatistikleri SELECT, B, A ya da START kapatır.
+Bu, oyunun PC'deki oyun kolu düzenidir (tetikler ZR ve ZL). Circle Pad az itilince
+yavaş yürünür. R ve L oyunun silah listesini açar, ateş tuşu seçili silahı ele alır.
+Alt ekranda silah resmine dokunmak şarjör değiştirir; öteki düğmelere de dokunulabilir.
+Dürbünlü tüfekte ZL dürbünü açar ve kapatır; açıkken R ve L yakınlaştırıp uzaklaştırır.
+
+HİLELER VE FPS SAYACI
+Oyun sırasında alt ekrandaki "Cheats" düğmesine dokunun: ölümsüzlük, bütün silahlar,
+cephane, can, zırh, polisi atlatma, para, uçma, duvarlardan geçme, hızlı koşu, yüksek
+zıplama, ağır çekim, kafa vuruşu, boş şehir. FPS sayacı da oradan açılıp kapanır.
+
+AYARLAR
+Duraklat > Options > Controls sayfasında: ateşi R'ye alan düzen, eski tuş düzeni
+("Classic"), bakış hızı, ters bakış, solak kullanım, hareketle nişan ve dil.
+Aynı sayfadaki "Drawing": "Smooth" en akıcısıdır, "Plain" ara resimleri kapatır, "One core"
+oyunu ve çizimi tek çekirdekte yürütür (yavaş). Görüntüde sorun olursa sırayla deneyin; bir
+sonraki haritadan itibaren geçerlidir.
+
+DOSYALAR (sdmc:/3ds/postal2)
+Saves                     Kayıtlar
+System/3DS-Settings.ini   Ayarlar (silinirse varsayılana döner)
+postal2-boot.log          Sorun olursa bu dosyaya bakın
+
+Kayıt, oyun sürerken arka planda karta yazılır (birkaç saniye). Bu sırada konsolu güç
+tuşundan kapatmayın; oyundan normal çıkışta kayıt tamamlanır.
+
+BİLİNEN EKSİKLER
+- Kalabalık yerlerde kare hızı düşer; haritaya girişte ilk birkaç saniye ağırdır.
+- Haritalar arası geçiş hâlâ zaman alır. Bir haritaya ilk giriş sonrakilerden uzundur:
+  oyun o sırada TexCache klasörüne, sonraki girişleri hızlandıran küçük dosyalar yazar.
+- Yeni görünen kişiler, dokuları okunana kadar bir an geç belirebilir.
+- Uzaktaki kişiler daha az ayrıntıyla çizilir.
+- Müzik için kartta oyunun Music klasörü (.ogg dosyaları) bulunmalıdır.
+- "Paradise Lost" eklentisi desteklenmez.
+- Bu bir betadır: pazartesi ve salı gerçek konsolda oynandı; sonraki günler yalnızca harita harita ve
+  PC'deki otomatik turlarla denendi. Sık kaydedin.
+
+SORUN BİLDİRMEK
+Nerede olduğunu yazın ve sdmc:/3ds/postal2/postal2-boot.log dosyasını ekleyin.
+TexCache klasörünü başkasına vermeyin: oyunun dokularından yapılır.
+
+TEŞEKKÜR
+- Bu portun temelindeki açık kaynak çalışma için p2HookedDev'e (MIT, bkz. LICENSE.txt).
+- POSTAL 2 için Running With Scissors'a. Oyunun bütün hakları onlarındır.
+- devkitPro, libctru ve citro3d.
+- THIRD-PARTY-LICENSES.txt dosyasındaki kitaplıkların yazarları, özellikle rapier3d ve parry3d.
