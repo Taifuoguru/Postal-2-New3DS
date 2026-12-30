@@ -27,10 +27,10 @@ Download **`PREPARE-SD.exe`** and **`postal2.cia`** from the [Releases](https://
 5. No sound? Run the DSP1 application once.
 
 Windows may warn about the program because it is not signed: "More info", then "Run anyway".
-`postal2-New3DS-beta-v35.zip` has everything together: both files, the Homebrew Launcher version, `README.txt`, Turkish instructions (`OKU-BENI.txt`) and the licences.
+`postal2-New3DS-beta-v35.zip` has everything together: both files, the Homebrew Launcher version, `README.txt` and the licences.
 
 ## Buttons and settings
-See [`README.txt`](README.txt) (English) or [`OKU-BENI.txt`](OKU-BENI.txt) (Türkçe).
+See [`README.txt`](README.txt).
 
 ## Known gaps (this is a beta)
 - The frame rate drops in fights and crowded places, and more with 3D on
