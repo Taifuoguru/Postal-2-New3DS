@@ -1,4 +1,4 @@
-POSTAL 2 - NEW NINTENDO 3DS (beta, build 35)
+POSTAL 2 - NEW NINTENDO 3DS (beta)
 Port by Taifuoguru
 
 An unofficial, free port made by a fan. It is not made or supported by Running With Scissors or Nintendo.

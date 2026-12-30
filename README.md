@@ -50,7 +50,7 @@ Download **`PREPARE-SD.exe`** and **`postal2.cia`** from the [Releases](https://
 5. No sound? Run the DSP1 application once.
 
 Windows may warn about the program because it is not signed: "More info", then "Run anyway".
-`postal2-New3DS-beta-v35.zip` has everything together: both files, the Homebrew Launcher version, `README.txt` and the licences.
+`postal2-New3DS-beta.zip` has everything together: both files, the Homebrew Launcher version, `README.txt` and the licences.
 
 ## Settings
 Pause > Options > Controls has a page made for the console:
